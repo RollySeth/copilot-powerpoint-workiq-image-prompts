@@ -23,6 +23,8 @@ Sample prompts for Copilot in PowerPoint, including Microsoft 365 WorkIQ-grounde
 | [Interactive Slider: Butterfly Before/After Reveal](./samples/powerpoint-interactivity/slider-before-after-reveal) | Create a full-bleed PowerPoint slide with a draggable before/after slider that reveals a photographic butterfly transforming into animated ASCII art. |
 | [Interactive Luminous Blob Profile](./samples/powerpoint-interactivity/luminous-blob-profile) | Create a futuristic profile slide with an electric-blue halo and an interactive flashlight beam that reveals an aligned full-color face using pointer, touch, or arrow keys. |
 | [Interactive Flashlight Reveal](./samples/powerpoint-interactivity/flashlight-reveal) | Generate a four-color fashion image, then reveal its original color beneath a black-and-white outline layer with a soft, pointer-controlled circular spotlight. |
+| [Work Interactive Wrap 2026](./samples/powerpoint-interactivity/work-interactive-wrap-2026) | Turn real Microsoft 365 activity into a warm coral-orange floral Wrapped with a clickable bento hub, animated detail views, and an autoplay tour. |
+| [PowerPoint Interactive Wrap 2026](./samples/powerpoint-interactivity/powerpoint-interactive-wrap-2026) | Celebrate files, favorites, co-authors, and monthly making in six animated pastel floral scenes grounded in real Microsoft 365 data. |
 
 ## PowerPoint animation prompts
 
