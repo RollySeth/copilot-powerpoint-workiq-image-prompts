@@ -253,9 +253,19 @@ Briefly report actual data coverage and the image-generation/editing tools used.
 
 ## Instructions
 
+### Option 1: Paste the prompt
+
 1. Open Copilot in PowerPoint.
 2. Paste the complete prompt above and let it run.
 3. Play and test the generated experience directly on the slide in the PowerPoint editor.
+
+### Option 2: Use a custom skill
+
+1. Download [SKILL.md](https://raw.githubusercontent.com/RollySeth/copilot-powerpoint-workiq-image-prompts/main/samples/powerpoint-interactivity/work-interactive-wrap-2026/SKILL.md) (save the file if it opens in your browser). It contains the same prompt.
+2. Open custom skills in Copilot in PowerPoint and add a skill. Import the file if supported, or copy its `name`, `description` and body into the corresponding fields, then save.
+3. Select the skill and ask: "Create My 2026 Wrapped." Let it run, then play and test directly on the slide in the PowerPoint editor.
+
+Custom-skill availability depends on your PowerPoint version and organization settings. If unavailable, use Option 1.
 
 ## Prerequisites
 
