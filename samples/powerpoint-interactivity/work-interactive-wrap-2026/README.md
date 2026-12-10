@@ -4,6 +4,12 @@
 
 Create a personalized Microsoft 365 year-in-review as an interactive PowerPoint slide. A glossy coral-orange floral opening leads to a clickable bento hub covering collaborators, work rhythms, supported numbers or achievements, and a standout month, followed by a guided autoplay tour and a floral finale.
 
+## Sample output
+
+<img width="740" height="419" alt="Opening screen" src="https://github.com/user-attachments/assets/c6f13b02-88bc-4f0f-85f6-dd316044ed51" />
+
+<img width="744" height="417" alt="Finale screen" src="https://github.com/user-attachments/assets/e625d4bd-c61f-4634-a048-5b0a8b5c8b81" />
+
 ## Prompt
 
 ```text
@@ -265,11 +271,9 @@ Briefly report actual data coverage and the image-generation/editing tools used.
 2. Open custom skills in Copilot in PowerPoint and add a skill. Import the file if supported, or copy its `name`, `description` and body into the corresponding fields, then save.
 3. Select the skill and ask: "Create My 2026 Wrapped." Let it run, then play and test directly on the slide in the PowerPoint editor.
 
-Custom-skill availability depends on your PowerPoint version and organization settings. If unavailable, use Option 1.
-
 ## Prerequisites
 
-- Copilot in PowerPoint with the 'create interactive slide' skill available.
+- Copilot in PowerPoint (which has 'create interactive slide' built in skill and custom skill support).
 - Work IQ access to the signed-in user's Microsoft 365 profile and relevant calendar, email, Teams, OneDrive, and SharePoint data.
 - Image generation and image editing capabilities, including transparent PNG export.
 
