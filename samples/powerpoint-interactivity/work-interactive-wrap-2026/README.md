@@ -176,7 +176,7 @@ One small section label, one large headline, one short insight, then only the ne
 Use 64px padding and a 48px gap; divide the remaining width 38% artwork / 62% text.
 Keep all content within those columns.
 
-Expand within the hub grid's exact bounds—not at the slide's top-left. Hide underlying hub tiles so none peek out.
+Zoom from the tile's own position to the hub grid's exact bounds, not from the slide's top-left. Other tiles must be fully faded out once the card is open, so none peek out.
 Preserve the shared header and bottom controls. No duplicate logo.
 
 Clicking warm-white space OUTSIDE a detail returns to the complete hub and pauses autoplay.
@@ -214,7 +214,7 @@ Use one tour scheduler.
 "Open my Wrapped" turns Play on and enters the hub.
 
 Tour:
-hub 2s → crew 5s → hub 1s → rhythm 5s → hub 1s → numbers/highlight 5s → hub 1s → month highlight 5s → hub 1s → finale.
+hub 6s → crew 5s → hub 5s → rhythm 5s → hub 5s → numbers/highlight 5s → hub 5s → month highlight 5s → hub 5s → finale.
 
 Transitions: 600ms ease-in-out within the content region.
 Pause freezes progress; Play resumes it. Tiles also open manually.
